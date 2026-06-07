@@ -1,0 +1,21 @@
+id,name,category,price,rating,description
+1,iPhone 15,Electronics,80000,4.8,Apple smartphone with A16 chip
+2,Samsung Galaxy S24,Electronics,70000,4.7,Android flagship smartphone
+3,MacBook Air M3,Electronics,120000,4.9,Lightweight laptop for productivity
+4,Dell XPS 13,Electronics,110000,4.8,Premium ultrabook laptop
+5,HP Spectre x360,Electronics,115000,4.7,Convertible touchscreen laptop
+6,Nike Air Max,Fashion,5000,4.5,Comfortable running shoes
+7,Adidas Ultraboost,Fashion,6500,4.6,High-performance sports shoes
+8,Puma Sneakers,Fashion,4500,4.4,Stylish casual footwear
+9,Python Programming Book,Books,600,4.7,Beginner friendly Python guide
+10,Data Structures Book,Books,800,4.8,DSA concepts and coding
+11,Machine Learning Guide,Books,1000,4.9,Practical ML learning resource
+12,Boat Earbuds,Electronics,2500,4.4,Wireless Bluetooth earbuds
+13,Sony Headphones,Electronics,6000,4.8,Noise cancelling headphones
+14,Smart Watch Pro,Electronics,7000,4.5,Fitness tracking smartwatch
+15,Gaming Mouse,Fashion,1500,4.4,Ergonomic gaming mouse
+16,Mechanical Keyboard,Electronics,3500,4.7,RGB mechanical keyboard
+17,Java Programming Book,Books,650,4.6,Comprehensive Java guide
+18,AI Fundamentals,Books,1200,4.8,Introduction to artificial intelligence
+19,Lenovo Yoga,Electronics,95000,4.6,Flexible business laptop
+20,Asus Zenbook,Electronics,98000,4.7,Slim premium ultrabook

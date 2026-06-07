@@ -1,0 +1,11 @@
+product_id,name,category,price,rating
+1,iPhone 15,Electronics,80000,4.8
+2,Samsung Galaxy S24,Electronics,70000,4.7
+3,MacBook Air M3,Electronics,120000,4.9
+4,Nike Shoes,Fashion,5000,4.5
+5,Adidas Sneakers,Fashion,4500,4.4
+6,Puma T-Shirt,Fashion,1500,4.3
+7,Python Programming,Books,600,4.7
+8,Data Structures Book,Books,800,4.8
+9,Machine Learning Guide,Books,1000,4.9
+10,Boat Earbuds,Electronics,2500,4.4
